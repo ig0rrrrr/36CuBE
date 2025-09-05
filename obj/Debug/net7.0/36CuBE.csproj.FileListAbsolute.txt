@@ -1,0 +1,15 @@
+C:\Data\Projekte\36CuBE\bin\Debug\net7.0\36CuBE.exe
+C:\Data\Projekte\36CuBE\bin\Debug\net7.0\36CuBE.deps.json
+C:\Data\Projekte\36CuBE\bin\Debug\net7.0\36CuBE.runtimeconfig.json
+C:\Data\Projekte\36CuBE\bin\Debug\net7.0\36CuBE.dll
+C:\Data\Projekte\36CuBE\bin\Debug\net7.0\36CuBE.pdb
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\36CuBE.csproj.AssemblyReference.cache
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\36CuBE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\36CuBE.AssemblyInfoInputs.cache
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\36CuBE.AssemblyInfo.cs
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\36CuBE.csproj.CoreCompileInputs.cache
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\36CuBE.dll
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\refint\36CuBE.dll
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\36CuBE.pdb
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\36CuBE.genruntimeconfig.cache
+C:\Data\Projekte\36CuBE\obj\Debug\net7.0\ref\36CuBE.dll
